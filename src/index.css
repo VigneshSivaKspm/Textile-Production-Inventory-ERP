@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 204 24% 96%;          /* #F2F5F7 */
+    --foreground: 208 23% 16%;          /* #202A33 */
+    --card: 0 0% 100%;                  /* #FFFFFF */
+    --card-foreground: 208 23% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 208 23% 16%;
+    --primary: 205 54% 31%;             /* #245578 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 207 24% 93%;           /* #E8EDF1 */
+    --secondary-foreground: 208 23% 16%;
+    --muted: 207 24% 93%;
+    --muted-foreground: 204 12% 45%;    /* #647580 */
+    --accent: 25 100% 95%;              /* #FFF0E5 */
+    --accent-foreground: 23 56% 50%;    /* #C66D37 */
+    --destructive: 355 56% 47%;         /* #BB343F */
+    --destructive-foreground: 0 0% 100%;
+    --border: 208 23% 88%;              /* #D8E0E7 */
+    --input: 208 23% 85%;
+    --ring: 205 54% 31%;
+    --radius: 0.5rem;
+
+    --leo-primary-hover: #1b4564;
+    --leo-sidebar: #182a38;
+    --leo-sidebar-active: #29475b;
+    --leo-sidebar-active-text: #e6f1fa;
+    --leo-success: #218359;
+    --leo-info: #2878a7;
+    --leo-warning: #b66a0b;
+    --leo-error: #bb343f;
+    --leo-text-secondary: #53616d;
+    --leo-copper: #c66d37;
+    --leo-copper-bg: #fff0e5;
+  }
+
+  .dark {
+    --background: 208 32% 10%;          /* #121B23 */
+    --foreground: 206 33% 96%;          /* #F1F5F8 */
+    --card: 205 29% 18%;                /* #202F3A */
+    --card-foreground: 206 33% 96%;
+    --popover: 205 29% 18%;
+    --popover-foreground: 206 33% 96%;
+    --primary: 205 68% 70%;             /* #80BCE6 */
+    --primary-foreground: 208 32% 10%;
+    --secondary: 204 29% 23%;           /* #293D4A */
+    --secondary-foreground: 206 33% 96%;
+    --muted: 204 29% 23%;
+    --muted-foreground: 206 24% 77%;    /* #B7C7D3 */
+    --accent: 25 32% 24%;
+    --accent-foreground: 25 84% 69%;    /* #F2A66F */
+    --destructive: 356 80% 80%;         /* #F5A1A6 */
+    --destructive-foreground: 208 32% 10%;
+    --border: 204 22% 29%;              /* #3A4E5B */
+    --input: 204 22% 29%;
+    --ring: 205 68% 70%;
+
+    --leo-primary-hover: #9acbf0;
+    --leo-sidebar: #152531;
+    --leo-sidebar-active: #29475b;
+    --leo-sidebar-active-text: #e6f1fa;
+    --leo-success: #82ddb0;
+    --leo-info: #86c9f6;
+    --leo-warning: #f4c77c;
+    --leo-error: #f5a1a6;
+    --leo-text-secondary: #b7c7d3;
+    --leo-copper: #f2a66f;
+    --leo-copper-bg: #362519;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'IBM Plex Sans', 'Noto Sans Tamil', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Sora', 'IBM Plex Sans', system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 117, 128, 0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 117, 128, 0.55);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
